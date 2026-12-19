@@ -1,0 +1,74 @@
+[
+  {
+    "id": "q01",
+    "pergunta": "Por que usar IA generativa em vez de OCR na triagem de documentos do KYC?",
+    "evidencia": ["o ocr exige documentos bem padronizados"],
+    "referencia": "Porque o OCR exige documentos bem padronizados, e a IA generativa lida com documentos variados, com formatos e termos diferentes, interpretando com mais flexibilidade."
+  },
+  {
+    "id": "q02",
+    "pergunta": "No piloto de atendimento, a IA fala diretamente com o cliente?",
+    "evidencia": ["não é a ia falando diretamente com o cliente"],
+    "referencia": "Não. O copiloto sugere respostas, insights e atalhos ao atendente humano durante a ligação, sob monitoramento humano."
+  },
+  {
+    "id": "q03",
+    "pergunta": "Dentro de que regras o agente de cobrança negocia?",
+    "evidencia": ["limite de desconto"],
+    "referencia": "Negocia em tempo real com base em regras já programadas, como limite de desconto e número de parcelas."
+  },
+  {
+    "id": "q04",
+    "pergunta": "O que uma empresa precisa ter para chegar à integração company-wide?",
+    "evidencia": ["base de dados unificada", "orquestrar decisões entre áreas"],
+    "referencia": "Base de dados unificada (como um data lake), governança de dados com regras padronizadas e infraestrutura capaz de orquestrar decisões entre áreas."
+  },
+  {
+    "id": "q05",
+    "pergunta": "Qual exemplo de empresa autônoma o texto descreve?",
+    "evidencia": ["fabricante de roupas"],
+    "referencia": "Uma fabricante de roupas que, ao detectar aumento de vendas de casacos numa região, analisa clima e estoque, redesenha o modelo, reprograma os robôs, ajusta preços e campanhas e redireciona a logística."
+  },
+  {
+    "id": "q06",
+    "pergunta": "Como ficaram os dados das empresas que passaram mal pela transformação digital?",
+    "evidencia": ["data swamps"],
+    "referencia": "Têm data lakes que mais parecem data swamps (pântanos de dados), além de APIs que não se conversam e cloud sem padronização."
+  },
+  {
+    "id": "q07",
+    "pergunta": "O que fazer se alguém oferecer um roadmap pronto de IA?",
+    "evidencia": ["roadmap pronto", "fuja"],
+    "referencia": "Fugir: quem aparece com um roadmap pronto está vendendo ilusão, porque cada empresa tem cultura, legado, operação e contexto diferentes."
+  },
+  {
+    "id": "q08",
+    "pergunta": "O que os colaboradores aprendem ao participar de pilotos?",
+    "evidencia": ["fine tuning"],
+    "referencia": "Passam a entender o que é fine tuning e o que é RAG, a diferenciar API relevante de buzzword vazia e a ver o que realmente agrega valor."
+  },
+  {
+    "id": "q09",
+    "pergunta": "Para que serve a IA generativa, no fim do dia?",
+    "evidencia": ["eficiência operacional", "novas linhas de receita", "exploração de novas oportunidades"],
+    "referencia": "Para três frentes: eficiência operacional, novas linhas de receita e exploração de novas oportunidades (como spin-offs e novos produtos)."
+  },
+  {
+    "id": "q10",
+    "pergunta": "Qual é o principal gargalo para adotar IA?",
+    "evidencia": ["não é técnico", "é cultural"],
+    "referencia": "O principal desafio não é técnico, é cultural; depois vêm abertura da liderança, adesão tecnológica, estruturação dos dados e capacitação."
+  },
+  {
+    "id": "q11",
+    "pergunta": "Por onde os pilotos de IA devem começar?",
+    "evidencia": ["projetos de back-office"],
+    "referencia": "Por projetos de back-office, de otimização interna: menor risco e complexidade, com equipes que já conhecem a jornada; depois vêm projetos para o cliente final e de P&D."
+  },
+  {
+    "id": "q12",
+    "pergunta": "Quais são os subpilares da base tecnológica?",
+    "evidencia": ["no-code/low-code", "infraestrutura privada e segura para llms", "plataforma de criação de agentes"],
+    "referencia": "Três: no-code/low-code, infraestrutura privada e segura para LLMs e plataforma de criação de agentes."
+  }
+]

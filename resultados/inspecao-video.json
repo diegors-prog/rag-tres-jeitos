@@ -1,0 +1,110 @@
+{
+  "q07": {
+    "candidatos": [
+      {
+        "pos": 1,
+        "secao": "Introdução – Como dar os primeiros passos com IA",
+        "inicio": "Nesta apresentação, vamos traçar esse caminho juntos:\nOnde estamos ago",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 2,
+        "secao": "Como ativar esse roadmap? > Conclusão Geral:",
+        "inicio": "A ativação do roadmap de IA exige uma abordagem integrada entre:  \n* C",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 3,
+        "secao": "Introdução – Como dar os primeiros passos com IA",
+        "inicio": "Antes de falar sobre ferramentas, frameworks ou linguagens, é importan",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 4,
+        "secao": "Estratégia de Capacitação em IA nas Organizações > 5. Recomendações Técnicas",
+        "inicio": "* Evitar contratar OpenAI Enterprise diretamente, por custo elevado e ",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 5,
+        "secao": "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "inicio": "No primeiro nível da matriz, chamado Ad-hoc, estamos falando de inicia",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 6,
+        "secao": "Por que *concepção sistêmica de pilotos*?",
+        "inicio": "Não estamos falando de MVP genérico, nem de PoC solta.\nEstamos falando",
+        "tem_evidencia": true
+      },
+      {
+        "pos": 7,
+        "secao": "Resultado: você constrói um roadmap realista, com base no que aprendeu",
+        "inicio": "* Investe onde já viu tração;  \n* Evita os projetos mirabolantes que n",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 8,
+        "secao": "Conclusão",
+        "inicio": "Se você quer mesmo colher valor com IA:  \n* Construa uma esteira robus",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 9,
+        "secao": "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "inicio": "Este é o cenário mais avançado possível atualmente, e ele exige:  \n* I",
+        "tem_evidencia": false
+      },
+      {
+        "pos": 10,
+        "secao": "Como implementar a transformação de IA em uma organização? > Conclusão desta parte",
+        "inicio": "A transformação com IA não substitui a digital – ela depende dela.  \n>",
+        "tem_evidencia": false
+      }
+    ],
+    "rerank": [
+      {
+        "nova_pos": 1,
+        "pos_original": 6,
+        "secao": "Por que *concepção sistêmica de pilotos*?",
+        "score": 0.8315952
+      },
+      {
+        "nova_pos": 2,
+        "pos_original": 2,
+        "secao": "Como ativar esse roadmap? > Conclusão Geral:",
+        "score": 0.5027105
+      },
+      {
+        "nova_pos": 3,
+        "pos_original": 5,
+        "secao": "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "score": 0.32155636
+      },
+      {
+        "nova_pos": 4,
+        "pos_original": 1,
+        "secao": "Introdução – Como dar os primeiros passos com IA",
+        "score": 0.32059842
+      }
+    ]
+  },
+  "q12_simples": [
+    {
+      "secao": "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+      "texto": "Resumo:\nA base tecnológica precisa sustentar a capacitação, a entrega de pilotos e a produtização. Ela se divide em três subpilares fundamentais:  \n---"
+    },
+    {
+      "secao": "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+      "texto": "Esse estágio exige fundação técnica e organizacional sólida:  \n1. Base de dados unificada (ex: Data Lake):  \n* Para que todos os agentes consumam as mesmas fontes e falem a mesma língua.  \n2. Governança de dados e regras padronizadas:  \n* Todos os sistemas e agentes operam com as mesmas premissas estratégicas.  \n3. Infraestrutura capaz de orquestrar decisões entre áreas:  \n* Os agentes conseguem atuar em conjunto em prol de objetivos corporativos.  \n---"
+    },
+    {
+      "secao": "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Conclusão do Nível 2",
+      "texto": "* A IA já impacta projetos reais, mas ainda como copiloto — não protagonista;  \n* O foco está em mitigar riscos e aumentar confiança na tecnologia;  \n* Esse nível é o trampolim para escalar para soluções mais amplas.  \n---"
+    },
+    {
+      "secao": "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+      "texto": "* Pequenos projetos piloto (PoCs) começam a surgir em diferentes áreas;  \n* Departamentos como marketing, atendimento ou TI iniciam experimentações independentes;  \n* Ainda sem padronização ou integração centralizada, mas com uma luz mais forte e visível;  \n* A IA generativa já começa a mostrar valor prático, ainda que com alto controle e baixa exposição ao risco.  \n---"
+    }
+  ]
+}

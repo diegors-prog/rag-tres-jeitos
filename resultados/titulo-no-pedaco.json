@@ -1,0 +1,269 @@
+{
+  "custo_us": 0.0244,
+  "resultados": [
+    {
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 881
+    },
+    {
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 946,
+      "posicao_antes_do_rerank": 1
+    },
+    {
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 1074
+    },
+    {
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 653
+    },
+    {
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 653,
+      "posicao_antes_do_rerank": 1
+    },
+    {
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 2053
+    },
+    {
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 505
+    },
+    {
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 727,
+      "posicao_antes_do_rerank": 1
+    },
+    {
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 1334
+    },
+    {
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "tokens_contexto": 467
+    },
+    {
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 450,
+      "posicao_antes_do_rerank": 2
+    },
+    {
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 681
+    },
+    {
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "tokens_contexto": 605
+    },
+    {
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 605,
+      "posicao_antes_do_rerank": 2
+    },
+    {
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 913
+    },
+    {
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 3,
+      "tokens_contexto": 605
+    },
+    {
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "tokens_contexto": 649,
+      "posicao_antes_do_rerank": 3
+    },
+    {
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 936
+    },
+    {
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 510
+    },
+    {
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 572,
+      "posicao_antes_do_rerank": null
+    },
+    {
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 1115
+    },
+    {
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 575
+    },
+    {
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 620,
+      "posicao_antes_do_rerank": 1
+    },
+    {
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 1714
+    },
+    {
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 734
+    },
+    {
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 834,
+      "posicao_antes_do_rerank": 1
+    },
+    {
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 1541
+    },
+    {
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 528
+    },
+    {
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 677,
+      "posicao_antes_do_rerank": null
+    },
+    {
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 1236
+    },
+    {
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 689
+    },
+    {
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 685,
+      "posicao_antes_do_rerank": null
+    },
+    {
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 1207
+    },
+    {
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "tokens_contexto": 456
+    },
+    {
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "tokens_contexto": 579,
+      "posicao_antes_do_rerank": 5
+    },
+    {
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "tokens_contexto": 738
+    }
+  ]
+}
