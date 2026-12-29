@@ -1,0 +1,5125 @@
+{
+  "custo_us": 0.216,
+  "reproduz_original": "36/36",
+  "linhas": [
+    {
+      "busca": "3-small",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 894,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 894,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 1036,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 611,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 611,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1464,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "4. Value Stream de Estratégia > Finalidade:",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 589,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia",
+        "4. Value Stream de Estratégia > Finalidade:",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 602,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1306,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Estratégia de Capacitação em IA nas Organizações > 3. Objetivo da Capacitação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 498,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Considerações Finais",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 464,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1234,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 3,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 3,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 3,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 3,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 626,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 3,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 3,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 921,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 6,
+      "secoes": [
+        "Introdução – Como dar os primeiros passos com IA",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Estratégia de Capacitação em IA nas Organizações > 5. Recomendações Técnicas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 558,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 6,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 606,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 6,
+      "secoes": [
+        "Introdução – Como dar os primeiros passos com IA",
+        "Como ativar esse roadmap?",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1135,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 2. Estrutura esperada: uma esteira contínua (maquininha)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 531,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "6. Value Stream de Desenvolvimento > Ações:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 475,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1276,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 10,
+      "secoes": [
+        "Nível 4 – Integração Company-wide",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 714,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 10,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 628,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 10,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 4 – Integração Company-wide",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1602,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 62,
+      "secoes": [
+        "Estratégia de Capacitação em IA nas Organizações > 5. Recomendações Técnicas",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 3 – Transformação de Departamento > Conclusão do Nível 3",
+        "Como ativar esse roadmap? > Conclusão Geral:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 421,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 62,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 744,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 62,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 921,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 62,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 539,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 62,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 478,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 62,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Conclusão"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 915,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 10,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Conclusão do Nível 2",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 453,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 10,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 428,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-small",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 10,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 738,
+      "igual_ao_original": true
+    },
+    {
+      "busca": "3-large",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 894
+    },
+    {
+      "busca": "3-large",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 894
+    },
+    {
+      "busca": "3-large",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 3 – Transformação de Departamento"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 1071
+    },
+    {
+      "busca": "3-large",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 707
+    },
+    {
+      "busca": "3-large",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 611
+    },
+    {
+      "busca": "3-large",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 2029
+    },
+    {
+      "busca": "3-large",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "4. Value Stream de Estratégia > Composição:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 651
+    },
+    {
+      "busca": "3-large",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 783
+    },
+    {
+      "busca": "3-large",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1320
+    },
+    {
+      "busca": "3-large",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Estratégia de Capacitação em IA nas Organizações > 3. Objetivo da Capacitação",
+        "Nível 4 – Integração Company-wide > Conclusão do Nível 4"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 507
+    },
+    {
+      "busca": "3-large",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Considerações Finais",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 464
+    },
+    {
+      "busca": "3-large",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 4,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Considerações Finais",
+        "Como implementar a transformação de IA em uma organização?",
+        "Como ativar esse roadmap?",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1765
+    },
+    {
+      "busca": "3-large",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "3-large",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "3-large",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 1162
+    },
+    {
+      "busca": "3-large",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "3-large",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "3-large",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 921
+    },
+    {
+      "busca": "3-large",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 6,
+      "secoes": [
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Estratégia de Capacitação em IA nas Organizações > 5. Recomendações Técnicas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 558
+    },
+    {
+      "busca": "3-large",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 6,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 606
+    },
+    {
+      "busca": "3-large",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 6,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Resultado: você constrói um roadmap realista, com base no que aprendeu",
+        "Como ativar esse roadmap?",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 683
+    },
+    {
+      "busca": "3-large",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?",
+        "Entrega Sistêmica de Pilotos e MVPs > 4. Como mensurar a maturidade da esteira de pilotos? > a) Indicadores quantitativos (etapa inicial)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 518
+    },
+    {
+      "busca": "3-large",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 488
+    },
+    {
+      "busca": "3-large",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1276
+    },
+    {
+      "busca": "3-large",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 4,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Para quem é a GenAI, no fim do dia?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 645
+    },
+    {
+      "busca": "3-large",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 645
+    },
+    {
+      "busca": "3-large",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Ativação de Value Streams para Maturidade em GenAI"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1089
+    },
+    {
+      "busca": "3-large",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como ativar esse roadmap? > Pilar 1 – Capacitação de Colaboradores",
+        "Conclusão"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 598
+    },
+    {
+      "busca": "3-large",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 5,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como ativar esse roadmap? > Pilar 1 – Capacitação de Colaboradores",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 583
+    },
+    {
+      "busca": "3-large",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1808
+    },
+    {
+      "busca": "3-large",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 58,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "Conclusão",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 621
+    },
+    {
+      "busca": "3-large",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 58,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Conclusão",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 569
+    },
+    {
+      "busca": "3-large",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 58,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Conclusão",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Resultado: você constrói um roadmap realista, com base no que aprendeu"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1030
+    },
+    {
+      "busca": "3-large",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "3. Value Stream de Governança > Composição:",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "O principal gargalo? Não é tecnologia. É cultura."
+      ],
+      "trechos": 4,
+      "tokens_contexto": 369
+    },
+    {
+      "busca": "3-large",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "O principal gargalo? Não é tecnologia. É cultura."
+      ],
+      "trechos": 4,
+      "tokens_contexto": 411
+    },
+    {
+      "busca": "3-large",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 1118
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "A frase que resume tudo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 735
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 894
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 811
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "A frase que resume tudo",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 502
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 648
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento",
+        "A frase que resume tudo",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1344
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 767
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia",
+        "Estratégia de Capacitação em IA nas Organizações"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 646
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1352
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 438
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 478
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1202
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 626
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 921
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "O caminho certo? Construir um mecanismo maduro de experimentação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 505
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 613
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Introdução – Como dar os primeiros passos com IA",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 720
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "A frase que resume tudo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 476
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 488
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap?",
+        "Entrega Sistêmica de Pilotos e MVPs"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1276
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 808
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 808
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1163
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 449
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como ativar esse roadmap? > Pilar 1 – Capacitação de Colaboradores",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Nível 3 – Transformação de Departamento > Impactos observados:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 503
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1327
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 42,
+      "secoes": [
+        "A frase que resume tudo",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 489
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 42,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 563
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 42,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "A frase que resume tudo",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 868
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "Como implementar a transformação de IA em uma organização? > Conclusão desta parte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 447
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 428
+    },
+    {
+      "busca": "gemini-001",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1284
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 764
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 739
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 811
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 544
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 648
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1424
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 783
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 783
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1320
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 4 – Integração Company-wide > Conclusão do Nível 4",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 519
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 478
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide",
+        "Como implementar a transformação de IA em uma organização?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1266
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 574
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Cuidado: a maioria das empresas ainda falham nesse ponto"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 592
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 1,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 505
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 720
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?",
+        "Entrega Sistêmica de Pilotos e MVPs > 4. Como mensurar a maturidade da esteira de pilotos? > a) Indicadores quantitativos (etapa inicial)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 518
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 488
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1276
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "A frase que resume tudo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 498
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 628
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1488
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Conclusão do Nível 2"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 397
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 454
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap?",
+        "Por isso, tenha clareza de onde quer chegar"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 892
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "A frase que resume tudo",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 469
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Conclusão"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 556
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "A frase que resume tudo",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 848
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 406
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 425
+    },
+    {
+      "busca": "gemini-2",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1284
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 764
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 739
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 811
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 652
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 648
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1424
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 783
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 783
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1320
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Conclusão do Nível 4",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 447
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 478
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Como implementar a transformação de IA em uma organização?",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1592
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Cuidado: a maioria das empresas ainda falham nesse ponto"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 592
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 1,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "O caminho certo? Construir um mecanismo maduro de experimentação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 505
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 613
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Introdução – Como dar os primeiros passos com IA",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 720
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 4. Como mensurar a maturidade da esteira de pilotos? > a) Indicadores quantitativos (etapa inicial)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 518
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 488
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1276
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "A frase que resume tudo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 498
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 628
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 4 – Integração Company-wide",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1489
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Conclusão do Nível 2"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 397
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 454
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap?",
+        "Por isso, tenha clareza de onde quer chegar"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 892
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "A frase que resume tudo",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 489
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 504
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "A frase que resume tudo",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 848
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "6. Value Stream de Desenvolvimento > Ações:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 469
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 425
+    },
+    {
+      "busca": "gemini-2-qa",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1284
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Ativação de Value Streams para Maturidade em GenAI",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Por isso, tenha clareza de onde quer chegar"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 620
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "A frase que resume tudo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 597
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 811
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "O caminho certo? Construir um mecanismo maduro de experimentação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 652
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Nível 3 – Transformação de Departamento",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1424
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 736
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > De automação para autonomia"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 783
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1320
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 4 – Integração Company-wide > Conclusão do Nível 4"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 456
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 510
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 1,
+      "tokens_contexto": 565
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Exemplo prático – Indústria da moda autônoma",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Cuidado: a maioria das empresas ainda falham nesse ponto"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 592
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 921
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Resultado: você constrói um roadmap realista, com base no que aprendeu",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 416
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Resultado: você constrói um roadmap realista, com base no que aprendeu"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 468
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Resultado: você constrói um roadmap realista, com base no que aprendeu",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1350
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 1. Como funciona na prática (via de regra)?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 609
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "Entrega Sistêmica de Pilotos e MVPs > 3. Qual o verdadeiro valor de um piloto?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 533
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 730
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "A frase que resume tudo",
+        "Por isso, tenha clareza de onde quer chegar",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 398
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 490
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "A frase que resume tudo",
+        "Por isso, tenha clareza de onde quer chegar",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 642
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Estratégia de Capacitação em IA nas Organizações",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Realidade do mercado: ainda estamos começando"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 372
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 511
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como ativar esse roadmap?",
+        "Realidade do mercado: ainda estamos começando",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1266
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 23,
+      "secoes": [
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Conclusão"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 522
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 23,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 504
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 23,
+      "secoes": [
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Como ativar esse roadmap?",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 948
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 2 – Infraestrutura Privada e Segura para LLMs",
+        "Como ativar esse roadmap? > Integração dos Pilares"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 445
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 360
+    },
+    {
+      "busca": "gemini-2-titulo",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 5,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1284
+    },
+    {
+      "busca": "bm25",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Nível 4 – Integração Company-wide",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 566
+    },
+    {
+      "busca": "bm25",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 538
+    },
+    {
+      "busca": "bm25",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 875
+    },
+    {
+      "busca": "bm25",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+        "Estratégia de Capacitação em IA nas Organizações > 5. Recomendações Técnicas",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 469
+    },
+    {
+      "busca": "bm25",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 501
+    },
+    {
+      "busca": "bm25",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Estratégia de Capacitação em IA nas Organizações"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 877
+    },
+    {
+      "busca": "bm25",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "De onde estamos partindo — e até onde podemos chegar?",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 591
+    },
+    {
+      "busca": "bm25",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 827
+    },
+    {
+      "busca": "bm25",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento",
+        "De onde estamos partindo — e até onde podemos chegar?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 809
+    },
+    {
+      "busca": "bm25",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 42,
+      "secoes": [
+        "A matriz de maturidade da GenAI nas empresas",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Estratégia de Capacitação em IA nas Organizações > 1. Como Capacitar os Colaboradores? > a) Modelos de Capacitação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 506
+    },
+    {
+      "busca": "bm25",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 42,
+      "secoes": [
+        "Considerações Finais",
+        "Extensão: Estrutura de Times com Value Streams > 3. Como montar um Value Stream",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 433
+    },
+    {
+      "busca": "bm25",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 4,
+      "rank_no_indice": 42,
+      "secoes": [
+        "A matriz de maturidade da GenAI nas empresas",
+        "Como ativar esse roadmap?",
+        "Estratégia de Capacitação em IA nas Organizações",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1851
+    },
+    {
+      "busca": "bm25",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 39,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 1 – No-code/Low-code",
+        "De onde estamos partindo — e até onde podemos chegar?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 432
+    },
+    {
+      "busca": "bm25",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 39,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 1 – No-code/Low-code",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 507
+    },
+    {
+      "busca": "bm25",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 39,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Estratégia de Capacitação em IA nas Organizações"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1722
+    },
+    {
+      "busca": "bm25",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 7,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > Conclusão desta parte",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 574
+    },
+    {
+      "busca": "bm25",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 7,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "bm25",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 7,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 1,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "bm25",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 641
+    },
+    {
+      "busca": "bm25",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 606
+    },
+    {
+      "busca": "bm25",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "A matriz de maturidade da GenAI nas empresas",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1064
+    },
+    {
+      "busca": "bm25",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 475
+    },
+    {
+      "busca": "bm25",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "6. Value Stream de Desenvolvimento > Ações:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 475
+    },
+    {
+      "busca": "bm25",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap?",
+        "6. Value Stream de Desenvolvimento",
+        "Entrega Sistêmica de Pilotos e MVPs"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 982
+    },
+    {
+      "busca": "bm25",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Impactos observados:",
+        "Nível 4 – Integração Company-wide",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 501
+    },
+    {
+      "busca": "bm25",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 537
+    },
+    {
+      "busca": "bm25",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Para quem é a GenAI, no fim do dia?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1620
+    },
+    {
+      "busca": "bm25",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Nível 3 – Transformação de Departamento > Conclusão do Nível 3",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 469
+    },
+    {
+      "busca": "bm25",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide > Conclusão do Nível 4"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 603
+    },
+    {
+      "busca": "bm25",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como implementar a transformação de IA em uma organização?",
+        "Nível 3 – Transformação de Departamento",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1600
+    },
+    {
+      "busca": "bm25",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 82,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 4. Como mensurar a maturidade da esteira de pilotos? > c) Conclusão operacional",
+        "Entrega Sistêmica de Pilotos e MVPs > 4. Como mensurar a maturidade da esteira de pilotos? > a) Indicadores quantitativos (etapa inicial)",
+        "Por isso, tenha clareza de onde quer chegar"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 491
+    },
+    {
+      "busca": "bm25",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 82,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 526
+    },
+    {
+      "busca": "bm25",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 82,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1882
+    },
+    {
+      "busca": "bm25",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 55,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 3 – Transformação de Departamento > Conclusão do Nível 3",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Estratégia de Capacitação em IA nas Organizações > 4. Indicadores de Sucesso da Capacitação > b) Fase avançada – Métricas qualitativas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 357
+    },
+    {
+      "busca": "bm25",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 55,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 426
+    },
+    {
+      "busca": "bm25",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 55,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Nível 3 – Transformação de Departamento",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Entrega Sistêmica de Pilotos e MVPs"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1001
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Nível 4 – Integração Company-wide",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 661
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 894
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 1036
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 611
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 622
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 1138
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 728
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 827
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 755
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 11,
+      "secoes": [
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "A matriz de maturidade da GenAI nas empresas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 461
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 11,
+      "secoes": [
+        "Considerações Finais",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 2 – Infraestrutura Privada e Segura para LLMs",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 463
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 11,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Nível 4 – Integração Company-wide",
+        "Considerações Finais"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1234
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 17,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 454
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 17,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 529
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 17,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 4,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 626
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 921
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Introdução – Como dar os primeiros passos com IA",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 606
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 606
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 2,
+      "secoes": [
+        "Introdução – Como dar os primeiros passos com IA",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 994
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 475
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "6. Value Stream de Desenvolvimento > Ações:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 475
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap?",
+        "6. Value Stream de Desenvolvimento",
+        "Entrega Sistêmica de Pilotos e MVPs"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1412
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 4,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Nível 4 – Integração Company-wide",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Para quem é a GenAI, no fim do dia?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 490
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 628
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 3,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 4 – Integração Company-wide",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 3 – Transformação de Departamento"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1829
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Conclusão do Nível 3",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 588
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 612
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 21,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Como ativar esse roadmap?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 2019
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 72,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "O caminho certo? Construir um mecanismo maduro de experimentação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 526
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 72,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Conclusão",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 532
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 72,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Conclusão"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 915
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 19,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 440
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 19,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 426
+    },
+    {
+      "busca": "3-small+bm25",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 19,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Como implementar a transformação de IA em uma organização?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "O principal gargalo? Não é tecnologia. É cultura."
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1652
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q01",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Nível 4 – Integração Company-wide",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 601
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q01",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 739
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q01",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Ativação de Value Streams para Maturidade em GenAI"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 570
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q02",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 538
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q02",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > Exemplo de projeto tangível:",
+        "Nível 3 – Transformação de Departamento > O que caracteriza essa fase?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada) > O que define esse estágio?",
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 622
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q02",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Nível 3 – Transformação de Departamento",
+        "Por que *concepção sistêmica de pilotos*?"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1291
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q03",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 749
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q03",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento > Exemplo prático: Recuperação de crédito com IA",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 4 – Integração Company-wide > Por que isso muda o jogo?",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 827
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q03",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 3 – Transformação de Departamento",
+        "Nível 3 – Transformação de Departamento"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 755
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q04",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 12,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Considerações Finais",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 449
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q04",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 12,
+      "secoes": [
+        "Considerações Finais",
+        "Nível 4 – Integração Company-wide > O que caracteriza essa fase?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 449
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q04",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 12,
+      "secoes": [
+        "Nível 4 – Integração Company-wide",
+        "A matriz de maturidade da GenAI nas empresas",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 3,
+      "tokens_contexto": 1303
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q05",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 11,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico > Subpilar 3 – Plataforma de Criação de Agentes",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 454
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q05",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 11,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A grande virada",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Importante realismo",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > A \"empresa de 1 bilhão com um único colaborador\""
+      ],
+      "trechos": 4,
+      "tokens_contexto": 467
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q05",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 11,
+      "secoes": [
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)"
+      ],
+      "trechos": 2,
+      "tokens_contexto": 908
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q06",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 4,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 626
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q06",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização? > O que é transformação digital?",
+        "Como implementar a transformação de IA em uma organização? > O que diferencia quem passou bem daquelas que tropeçaram?",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 550
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q06",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 4,
+      "secoes": [
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 1,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q07",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Como implementar a transformação de IA em uma organização? > O erro que muitas empresas vão cometer novamente…"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 531
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q07",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Como ativar esse roadmap? > Conclusão Geral:",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas)",
+        "Introdução – Como dar os primeiros passos com IA"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 606
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q07",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Por que *concepção sistêmica de pilotos*?",
+        "Introdução – Como dar os primeiros passos com IA",
+        "Como ativar esse roadmap?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 994
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q08",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "6. Value Stream de Desenvolvimento > Ações:",
+        "Entrega Sistêmica de Pilotos e MVPs > 4. Como mensurar a maturidade da esteira de pilotos? > a) Indicadores quantitativos (etapa inicial)"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 460
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q08",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "6. Value Stream de Desenvolvimento > Ações:"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 475
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q08",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Efeito colateral positivo: capacitação natural dos times",
+        "Como ativar esse roadmap?",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "2. Value Stream de Educação"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1415
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q09",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Ativação de Value Streams para Maturidade em GenAI > Objetivo Central",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 490
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q09",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 2,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Exemplo prático: setor bancário",
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 4 – Integração Company-wide",
+        "Nível 4 – Integração Company-wide > Exemplo prático: Resolução automatizada de falhas críticas"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 628
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q09",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "Para quem é a GenAI, no fim do dia?",
+        "Nível 2 – Projetos Discretos (Fase Experimental Controlada)",
+        "Ativação de Value Streams para Maturidade em GenAI",
+        "Nível 4 – Integração Company-wide"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1089
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q10",
+      "jeito": "simples",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Como implementar a transformação de IA em uma organização? > O que funciona, então?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 461
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q10",
+      "jeito": "rerank",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Nível 1 – Ad-hoc (Iniciativas Isoladas) > Conclusão do nível Ad-hoc",
+        "Como implementar a transformação de IA em uma organização? > E a IA, entra onde?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 454
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q10",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 1,
+      "secoes": [
+        "O principal gargalo? Não é tecnologia. É cultura.",
+        "Como ativar esse roadmap?",
+        "Como implementar a transformação de IA em uma organização?",
+        "Como implementar a transformação de IA em uma organização?"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1560
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q11",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 50,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Entrega Sistêmica de Pilotos e MVPs > 5. Ciclo Sistêmico Ideal",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 526
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q11",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 50,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 2 – Entrega Sistêmica de Pilotos e MVPs",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Por que *concepção sistêmica de pilotos*?",
+        "Conclusão"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 556
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q11",
+      "jeito": "parent",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 50,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "O caminho certo? Construir um mecanismo maduro de experimentação",
+        "Entrega Sistêmica de Pilotos e MVPs",
+        "Efeito colateral positivo: capacitação natural dos times"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 962
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q12",
+      "jeito": "simples",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 9,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise) > Estado da arte",
+        "Como implementar a transformação de IA em uma organização? > Conclusão desta parte"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 459
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q12",
+      "jeito": "rerank",
+      "chegou": false,
+      "posicao": null,
+      "rank_no_indice": 9,
+      "secoes": [
+        "Como ativar esse roadmap? > Pilar 4 – Foundation Tecnológico",
+        "Nível 4 – Integração Company-wide > O que é necessário para chegar aqui?",
+        "Como ativar esse roadmap? > Integração dos Pilares",
+        "O principal gargalo? Não é tecnologia. É cultura."
+      ],
+      "trechos": 4,
+      "tokens_contexto": 411
+    },
+    {
+      "busca": "gemini-2+bm25",
+      "id": "q12",
+      "jeito": "parent",
+      "chegou": true,
+      "posicao": 1,
+      "rank_no_indice": 9,
+      "secoes": [
+        "Como ativar esse roadmap?",
+        "Nível 5 – Operação Autônoma (Autonomous Enterprise)",
+        "Como implementar a transformação de IA em uma organização?",
+        "Nível 3 – Transformação de Departamento"
+      ],
+      "trechos": 4,
+      "tokens_contexto": 1728
+    }
+  ]
+}
