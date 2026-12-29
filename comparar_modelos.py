@@ -24,7 +24,6 @@ Chaves: OPENAI_API_KEY e GEMINI_API_KEY no .env (como o comparar.py); sem GEMINI
 """
 
 import hashlib
-import itertools
 import json
 import os
 import random
@@ -58,7 +57,7 @@ ARQ = {
     "erros": PASTA / "erros.jsonl",
 }
 RODADAS = 3
-TETO_US = {"openai": 6.00, "gemini": 5.00}
+TETO_US = {"openai": 12.00, "gemini": 10.00}  # o total de todos os testes; era 6 e 5 antes do teste com a LGPD
 LIMITE_SAIDA = 8000  # tokens de saída por resposta (raciocínio incluído); folga larga, só para não estourar o custo
 
 # id: (modelo, esforço de raciocínio, US$ por 1M tokens de entrada, de saída). Esforço None = parâmetro não enviado:
@@ -247,6 +246,8 @@ def esquema_openai(campos):
 
 def validar(julgamento, campos):
     """Recusa julgamento fora do formato: a exceção vai para erros.jsonl e a etapa refaz a chamada na próxima vez."""
+    if not isinstance(julgamento, dict):  # JSON válido que não é objeto ([], null): sem isto seria AttributeError
+        raise ValueError(f"julgamento não é um objeto: {type(julgamento).__name__}")
     for nome, tipo in campos.items():
         v = julgamento.get(nome)
         if isinstance(tipo, list) and v not in tipo:
@@ -264,6 +265,7 @@ def chamar_gemini(prompt, campos):
     }
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
     esperas = 0
+    gasto = 0.0  # o de todas as tentativas cobradas, inclusive as que vieram fora do formato
     for tentativa in range(7):
         t0 = time.perf_counter()
         try:
@@ -278,6 +280,9 @@ def chamar_gemini(prompt, campos):
             time.sleep(min(60, 2 ** tentativa * 2))
             continue
         if r.status_code != 200:
+            if gasto:  # as tentativas anteriores, fora do formato, foram cobradas
+                grava(ARQ["erros"], {"etapa": "Gemini sem resposta válida", "erro": f"HTTP {r.status_code}",
+                                     "provedor": "gemini", "custo_us": gasto})
             raise RuntimeError(f"Gemini HTTP {r.status_code}: {r.text[:300]}")
         d = r.json()
         uso = d.get("usageMetadata", {})
@@ -285,6 +290,7 @@ def chamar_gemini(prompt, campos):
         saida = uso.get("candidatesTokenCount", 0) + uso.get("thoughtsTokenCount", 0)
         custo = entrada * preco_in / 1e6 + saida * preco_out / 1e6
         GASTO.soma("gemini", custo)
+        gasto += custo
         cand = (d.get("candidates") or [{}])[0]
         texto = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought"))
         try:
@@ -292,9 +298,13 @@ def chamar_gemini(prompt, campos):
         except json.JSONDecodeError:
             esperas += 1
             continue  # resposta cortada ou fora do formato: tenta de novo (o custo já foi somado)
+        # entrada e saída são da última tentativa; o custo é o de todas (o teto e o custo do teste leem este campo)
         return {"julgamento": j, "fim": cand.get("finishReason"), "entrada": entrada, "saida": saida,
-                "pensamento": uso.get("thoughtsTokenCount", 0), "segundos": round(segundos, 2), "custo_us": custo,
+                "pensamento": uso.get("thoughtsTokenCount", 0), "segundos": round(segundos, 2), "custo_us": gasto,
                 "esperas": esperas, "modelo_servido": d.get("modelVersion", modelo), "provedor": "gemini"}
+    if gasto:
+        grava(ARQ["erros"], {"etapa": "Gemini sem resposta válida", "erro": "7 tentativas", "provedor": "gemini",
+                             "custo_us": gasto})
     raise RuntimeError("Gemini: sem resposta válida depois de 7 tentativas")
 
 
@@ -344,6 +354,13 @@ def responder_um(cfg_id, rodada, ctx, pergunta, arq):
     return r
 
 
+def custo_perdido(r, resp, motivo):
+    """Grava em erros.jsonl o custo de uma chamada cujo julgamento veio fora do formato. O teto e o custo de cada
+    teste somam os arquivos, e sem este registro essa chamada paga ficaria de fora."""
+    grava(ARQ["erros"], {"etapa": "julgamento fora do formato", "id": resp["id"], "jeito": resp["jeito"],
+                         "erro": motivo[:200], "provedor": r["provedor"], "custo_us": r["custo_us"]})
+
+
 def julgar_um(julgador, resp, perguntas, contextos, arq):
     p = perguntas[resp["id"]]
     ctx = contextos[(resp["id"], resp["jeito"])]
@@ -359,6 +376,7 @@ def julgar_um(julgador, resp, perguntas, contextos, arq):
         except json.JSONDecodeError:
             j = {}
         if type(j.get("nota")) is not int or j["nota"] not in (0, 1, 2):
+            custo_perdido(r, resp, f"nota inválida: {j.get('nota')!r}")
             raise ValueError(f"nota inválida: {j.get('nota')!r}")
         julgamento = {"nota": j["nota"], "motivo": j.get("motivo", "")}
     else:
@@ -372,11 +390,19 @@ def julgar_um(julgador, resp, perguntas, contextos, arq):
         if julgador in ("sol", "aterramento-sol"):
             modelo, esforco, p_in, p_out = JUIZ_SOL
             r = chamar_openai(modelo, esforco, p_in, p_out, prompt, esquema=esquema_openai(campos))
-            julgamento = json.loads(r["texto"])
+            try:
+                julgamento = json.loads(r["texto"])
+            except json.JSONDecodeError:
+                custo_perdido(r, resp, "JSON inválido")
+                raise
         else:  # gemini, repeticao, aterramento
             r = chamar_gemini(prompt, campos)
             julgamento = r.pop("julgamento")
-        validar(julgamento, campos)
+        try:
+            validar(julgamento, campos)
+        except ValueError as e:
+            custo_perdido(r, resp, str(e))
+            raise
     r.pop("texto", None)
     grava(arq, {"chave": chave_resposta(resp["id"], resp["jeito"], resp["resposta"]), "id": resp["id"],
                 "jeito": resp["jeito"], **julgamento, **r})
@@ -449,7 +475,11 @@ def etapa_contextos():
         r = chamar_gemini(JUIZ_CONTEXTO.format(pergunta=p["pergunta"], referencia=p["referencia"],
                                                contexto=c["contexto"]), CAMPOS_CONTEXTO)
         j = r.pop("julgamento")
-        validar(j, CAMPOS_CONTEXTO)
+        try:
+            validar(j, CAMPOS_CONTEXTO)
+        except ValueError as e:
+            custo_perdido(r, c, str(e))
+            raise
         grava(arq, {"chave": f"{c['id']}|{c['jeito']}", "id": c["id"], "jeito": c["jeito"], "chegou": c["chegou"],
                     **j, **r})
 
@@ -512,7 +542,8 @@ def permutacao(ls, condicao, alvo, ls_base):
     tão grande quanto o observado. Só as perguntas que mudaram contam, e com poucas o p não desce: com 3 perguntas
     mudando, o menor possível é 2/8 = 0,25; com 4, 0,125. Sem pergunta em comum, ou com número diferente de
     respostas julgadas numa pergunta (um julgamento que parou no meio), devolve p None: a diferença de contagem
-    misturaria acerto com julgamento faltando."""
+    misturaria acerto com julgamento faltando. A conta é exata sem listar as 2^n trocas de sinal: soma, pergunta a
+    pergunta, em quantas trocas sai cada total (assim cabe também com 30 perguntas mudando)."""
     ga, gb = _grupos(ls, condicao, alvo), _grupos(ls_base, condicao, alvo)
     comuns = sorted(set(ga) & set(gb))
     if not comuns or any(len(ga[k]) != len(gb[k]) for k in comuns):
@@ -522,9 +553,16 @@ def permutacao(ls, condicao, alvo, ls_base):
     if not d:
         return {"p": 1.0, "perguntas_que_mudaram": 0}
     obs = abs(sum(d))
-    extremos = sum(abs(sum(s * x for s, x in zip(sinais, d))) >= obs
-                   for sinais in itertools.product((1, -1), repeat=len(d)))
-    return {"p": round(extremos / 2 ** len(d), 4), "perguntas_que_mudaram": len(d)}
+    totais = {0: 1}  # total com os sinais trocados → em quantas combinações ele sai
+    for x in d:
+        novo = {}
+        for t, n in totais.items():
+            novo[t + x] = novo.get(t + x, 0) + n
+            novo[t - x] = novo.get(t - x, 0) + n
+        totais = novo
+    extremos = sum(n for t, n in totais.items() if abs(t) >= obs)
+    p = extremos / 2 ** len(d)
+    return {"p": round(p, 4) if p >= 1e-4 else float(f"{p:.2g}"), "perguntas_que_mudaram": len(d)}
 
 
 def kappa(pares):

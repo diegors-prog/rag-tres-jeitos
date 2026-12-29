@@ -1,0 +1,2 @@
+# A lei e as perguntas ficam com LF em qualquer sistema: o comparar_lgpd.py confere o sha1 dos bytes desses arquivos.
+lgpd/** text eol=lf
